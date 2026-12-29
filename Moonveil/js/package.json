@@ -1,0 +1,8 @@
+{
+  "name": "astral-moonveil-js",
+  "private": true,
+  "description": "Astral Moonveil JavaScript readers (MIT, see ../LICENSE). Copyright (c) 2026 the Deobfuscations authors.",
+  "dependencies": {
+    "luaparse": "^0.3.1"
+  }
+}
