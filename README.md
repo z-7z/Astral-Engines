@@ -19,6 +19,9 @@ from its own directory — see its README for requirements and usage.
 | wYnFuscate | axom lift 1.4.1 + own constant dumper/static | Python / JavaScript | axom provenance in NOTICE; own parts MIT | [wYnFuscate/](wYnFuscate/) |
 | Centurion | v6/v6.1 static lift — **incomplete, partial only** | Python | provenance in NOTICE | [Centurion/](Centurion/) |
 | Rbx Lol | VM decompiler | Python | MIT | [RbxLol/](RbxLol/) |
+| Luraph | v14.7 | Python / Luau harness | larpcorrupt provenance in NOTICE; own static tools MIT | [Luraph/v14.7/](Luraph/v14.7/) |
+| Eatfuscator | static inspection/recovery | Python | own tools; upstream AGPL-3.0 text kept verbatim | [Eatfuscator/](Eatfuscator/) |
+| ExFuscator | static VM decode / partial lift | Python | MIT | [ExFuscator/](ExFuscator/) |
 
 ## Quick start
 
@@ -62,6 +65,26 @@ Rbx Lol:
 
 ```sh
 python3 RbxLol/deobfuscate.py input.lua -o output.lua
+```
+
+Luraph v14.7 (sandbox required — see its README):
+
+```sh
+cd Luraph/v14.7/engine && python3 cli.py --engine 14.7 input.lua -o output.lua
+```
+
+Eatfuscator (static, executes nothing):
+
+```sh
+python3 Eatfuscator/inspect_eat.py suspicious.lua
+python3 Eatfuscator/inner_image.py suspicious.lua --structure
+```
+
+ExFuscator (labelled partial lift):
+
+```sh
+pip install -r ExFuscator/requirements.txt
+python3 ExFuscator/exfuscator.py input.lua -o output.lua
 ```
 
 ## Notes

@@ -72,3 +72,33 @@ Centurion  (Centurion/)
 Rbx Lol  (RbxLol/)
   Copyright (c) 2026 Arena Deobfuscations, MIT License; full text in
   RbxLol/LICENSE.
+
+Luraph v14.7  (Luraph/v14.7/)
+  engine/ is the v14.7 frontend/lifter subset of the larpcorrupt project
+  (https://github.com/larpcorrupt/luraph-v15-v14.x-deobfuscator), commit
+  a577e5f8f4cd031978f8ec935b9785b5495374ac, integrated with the author's
+  permission relayed by the repository owner. The upstream repository did
+  not publish a license at the time of import; that permission is specific
+  to this project and is not a general upstream license. Full attribution
+  is kept verbatim in Luraph/v14.7/UPSTREAM.md. Only the v14.7 components
+  are published; no v14.8/v14.9/v15 engines are included.
+  static/ contains Arena Deobfuscations' own static analysis tools, MIT
+  License. Luau interpreter binaries are not bundled (build provenance not
+  independently verified).
+
+Eatfuscator  (Eatfuscator/)
+  Arena Deobfuscations' own static inspection/recovery tools for the
+  Eatfuscator format studied at tienxida112-blip/Eatfuscator
+  (https://github.com/tienxida112-blip/Eatfuscator), commit
+  06e542b4e01e40c21dbb49f2ac9e062359664f0b (package 0.40.0). The upstream
+  project's GNU AGPL v3 license text is kept verbatim in
+  Eatfuscator/UPSTREAM-LICENSE.txt. Upstream sample fixtures and reference
+  sources are not published here.
+
+ExFuscator  (ExFuscator/)
+  Copyright (c) 2026 Arena Deobfuscations, MIT License. The project's own
+  ExFuscator analysis engine (static VM decoding, partial lift, source
+  reconstruction); output is a labelled partial, never original source.
+  deps/lua_parse.py is the project's own parsing helper. Third-party
+  Python dependency: luaparser (see ExFuscator/requirements.txt), under
+  its own license, not bundled here.
