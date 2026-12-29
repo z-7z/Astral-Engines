@@ -1,0 +1,44 @@
+Astral Engines — Attribution and Provenance
+============================================
+
+Repository: https://github.com/z-7z/Astral-Engines
+Maintained by Astral / Arena Deobfuscations (z-7z), 2026.
+Removing or altering any notice or credit below is prohibited; see LICENSE.
+
+MoonSec v3  (MoonSec/v3/)
+  Based on tupsutumppu/MoonsecDeobfuscator
+  (https://github.com/tupsutumppu/MoonsecDeobfuscator).
+  Licensed under GNU GPL v3; full text in MoonSec/v3/LICENSE.
+  Bundled dependency: unluac (MoonSec/v3/deps/unluac), with its own license
+  texts kept verbatim in MoonSec/v3/deps/unluac/LICENSE and
+  MoonSec/v3/deps/unluac/source/license.txt.
+
+MoonSec v2  (MoonSec/v2/)
+  Copied from neosnappp/moonsec-v2-deobfuscator
+  (https://github.com/neosnappp/moonsec-v2-deobfuscator).
+  GitHub reports no recognized license for the upstream repository. The
+  repository owner confirmed permission to include this copy in this project;
+  that confirmation is specific to this use and is not a general upstream
+  license. MoonSec/v3/LICENSE (GPL v3) covers v3 only, not v2.
+  Sample collection referenced by the engine:
+  https://github.com/terrorlua/obfuscator-samples/tree/main/MoonSec/V2
+
+Moonveil  (Moonveil/)
+  Own C# engine and JS readers: Copyright (c) 2026 the Deobfuscations
+  authors, MIT License; full text in Moonveil/LICENSE.
+  Vendored third-party tools, kept verbatim with notices untouched:
+    - Moonveil/external/moonveil-2.1.0/
+      Nonition/MoonveilDeobfuscator, commit
+      f2fcc68bae5b9cfbab92cd58a722db3eabccdf50, MIT,
+      (c) 2026 Moonveil Profile Toolkit contributors.
+    - Moonveil/external/axom-moonveil-deobfuscator/
+      axom0022/moonveil-deobfuscator-byaxom, commit
+      518e8546d341d26e42e423e8ea4f64a46dc4405a, MIT, (c) 2026 Axom.
+      Its bundled moonveil_vm keeps its own LICENSE in place.
+  Credit for MoonVeil itself, and for the work these tools build on, goes to
+  MooNard — recorded here at the repository owner's direction.
+
+Ironveil  (Ironveil/)
+  Copyright (c) 2026 Arena Deobfuscations, MIT License; full text in
+  Ironveil/LICENSE. Original IronVeil obfuscator project:
+  https://github.com/memcpython/ironveil

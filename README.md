@@ -1,0 +1,53 @@
+# Astral Engines
+
+Ready-to-use Lua/Luau deobfuscation engines from **Astral / Arena
+Deobfuscations**, organized by engine and version. Each engine runs standalone
+from its own directory — see its README for requirements and usage.
+
+> **Rights are strict.** Every copyright notice, license, and credit in this
+> repository must stay exactly as published. Removing or altering them is
+> prohibited and will be pursued, including via DMCA. See [LICENSE](LICENSE)
+> and [NOTICE](NOTICE) before using or redistributing anything here.
+
+## Engines
+
+| Engine | Versions | Language | License | Directory |
+| --- | --- | --- | --- | --- |
+| MoonSec | v3, v2 | C# (.NET 9) / Python | GPL-3.0 (v3); v2 provenance in NOTICE | [MoonSec/](MoonSec/) |
+| Moonveil | 1.x, 2.x (incl. 2.1.0) | C# / JavaScript / Python | MIT (own + vendored) | [Moonveil/](Moonveil/) |
+| Ironveil | v1 | JavaScript (Node.js) | MIT | [Ironveil/](Ironveil/) |
+
+## Quick start
+
+MoonSec v3 (disassembly / bytecode):
+
+```sh
+cd MoonSec/v3
+dotnet build MoonsecDeobfuscator.csproj -c Release
+dotnet run --project MoonsecDeobfuscator.csproj -c Release -- -dis -i input.lua -o output.txt
+```
+
+MoonSec v2:
+
+```sh
+python3 MoonSec/v2/discord_adapter.py input.lua output.lua
+```
+
+Ironveil:
+
+```sh
+node Ironveil/deobfuscator/index.js input.lua output.lua
+```
+
+Moonveil: see [Moonveil/README.md](Moonveil/README.md) — the C# engine, the
+JS readers, and the vendored analyzers each document their own entry point.
+
+## Notes
+
+- Support depends on the input variant; unsupported variants are refused or
+  labelled rather than guessed at. Recovered output is not guaranteed
+  equivalent to the original source.
+- These are the public engines. The Astral Logger and current Astral
+  obfuscator are not published here.
+- Full attribution for every upstream project is in [NOTICE](NOTICE); each
+  engine directory keeps its original license text verbatim.
