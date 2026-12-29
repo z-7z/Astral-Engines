@@ -26,6 +26,7 @@ Join the Astral Discord server for support, updates, and new engine releases:
 | Centurion | v6/v6.1 static lift — **incomplete, partial only** | Python | provenance in NOTICE | [Centurion/](Centurion/) |
 | Rbx Lol | VM decompiler | Python | MIT | [RbxLol/](RbxLol/) |
 | Luraph | v14.7 | Python / Luau harness | larpcorrupt provenance in NOTICE; own static tools MIT | [Luraph/v14.7/](Luraph/v14.7/) |
+| Luraph | v15.2 (also v15/v15.0/v15.1) — **partial lift, completeness not established** | Node.js / Python / Luau harness | MIT (caomod2077, via ServerDeadd fork) | [Luraph/v15.2/](Luraph/v15.2/) |
 | Eatfuscator | static inspection/recovery | Python | own tools; upstream AGPL-3.0 text kept verbatim | [Eatfuscator/](Eatfuscator/) |
 | ExFuscator | static VM decode / partial lift | Python | MIT | [ExFuscator/](ExFuscator/) |
 
@@ -77,6 +78,15 @@ Luraph v14.7 (sandbox required — see its README):
 
 ```sh
 cd Luraph/v14.7/engine && python3 cli.py --engine 14.7 input.lua -o output.lua
+```
+
+Luraph v15.2 (**partial lift** — large structured recovery on real
+samples, completeness not established, no percentage claimed; sandbox
+required, Luau binaries not bundled — see its README):
+
+```sh
+cd Luraph/v15.2 && node deob.js --detect input.lua
+node deob.js input.lua -o output.lua
 ```
 
 Eatfuscator (static, executes nothing):

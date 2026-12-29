@@ -84,7 +84,8 @@ Luraph v14.7  (Luraph/v14.7/)
   not publish a license at the time of import; that permission is specific
   to this project and is not a general upstream license. Full attribution
   is kept verbatim in Luraph/v14.7/UPSTREAM.md. Only the v14.7 components
-  are published; no v14.8/v14.9/v15 engines are included.
+  are published in that directory; no v14.8/v14.9 engines are included.
+  (The separate Luraph/v15.2/ engine is documented below.)
   static/ contains Arena Deobfuscations' own static analysis tools, MIT
   License. Luau interpreter binaries are not bundled (build provenance not
   independently verified).
@@ -105,3 +106,20 @@ ExFuscator  (ExFuscator/)
   deps/lua_parse.py is the project's own parsing helper. Third-party
   Python dependency: luaparser (see ExFuscator/requirements.txt), under
   its own license, not bundled here.
+
+Luraph v15.2  (Luraph/v15.2/)
+  Devirtualization/analysis engine for Luraph v15 / v15.0 / v15.1 /
+  v15.2, as used by the Astral / Arena Deobfuscations bot for the
+  v15.2 route. Original engine by caomod2077
+  (https://github.com/caomod2077/Deobfuscator-Luraph-V15), MIT
+  License, Copyright (c) 2026 caomod2077; full text kept verbatim in
+  Luraph/v15.2/LICENSE. Vendored via the ServerDeadd fork
+  (https://github.com/ServerDeadd/Luraph-v15.1-Deobfuscator),
+  upstream commit 337d9563202559c092a7a9618c4ac284aceae385;
+  provenance note kept verbatim in Luraph/v15.2/README.vendor.md.
+  Recovery is PARTIAL: a structured lift/inspection candidate whose
+  completeness is not established; no recovery percentage is claimed
+  and output is not guaranteed equivalent to the original source.
+  Luau interpreter binaries are not bundled (build provenance not
+  independently verified); sample fixtures are not published here.
+  Removing or altering this attribution is prohibited; see LICENSE.
