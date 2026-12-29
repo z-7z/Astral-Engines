@@ -9,6 +9,12 @@ from its own directory — see its README for requirements and usage.
 > prohibited and will be pursued, including via DMCA. See [LICENSE](LICENSE)
 > and [NOTICE](NOTICE) before using or redistributing anything here.
 
+## Community
+
+Join the Astral Discord server for support, updates, and new engine releases:
+
+**https://dsc.gg/astral-logger**
+
 ## Engines
 
 | Engine | Versions | Language | License | Directory |
