@@ -16,6 +16,9 @@ from its own directory — see its README for requirements and usage.
 | MoonSec | v3, v2 | C# (.NET 9) / Python | GPL-3.0 (v3); v2 provenance in NOTICE | [MoonSec/](MoonSec/) |
 | Moonveil | 1.x, 2.x (incl. 2.1.0) | C# / JavaScript / Python | MIT (own + vendored) | [Moonveil/](Moonveil/) |
 | Ironveil | v1 | JavaScript (Node.js) | MIT | [Ironveil/](Ironveil/) |
+| wYnFuscate | axom lift 1.4.1 + own constant dumper/static | Python / JavaScript | axom provenance in NOTICE; own parts MIT | [wYnFuscate/](wYnFuscate/) |
+| Centurion | v6/v6.1 static lift — **incomplete, partial only** | Python | provenance in NOTICE | [Centurion/](Centurion/) |
+| Rbx Lol | VM decompiler | Python | MIT | [RbxLol/](RbxLol/) |
 
 ## Quick start
 
@@ -41,6 +44,25 @@ node Ironveil/deobfuscator/index.js input.lua output.lua
 
 Moonveil: see [Moonveil/README.md](Moonveil/README.md) — the C# engine, the
 JS readers, and the vendored analyzers each document their own entry point.
+
+wYnFuscate (axom lift; credit axom0022 / Axomic):
+
+```sh
+python3 wYnFuscate/deobfuscate.py input.lua output.lua
+```
+
+Centurion (**incomplete** — static lift/cleaner only, payload recovery
+currently 0%, results are labelled partials, never full source):
+
+```sh
+python3 Centurion/centurion.py deobfuscate input.lua --out-dir out/
+```
+
+Rbx Lol:
+
+```sh
+python3 RbxLol/deobfuscate.py input.lua -o output.lua
+```
 
 ## Notes
 

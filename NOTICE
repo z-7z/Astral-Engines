@@ -42,3 +42,33 @@ Ironveil  (Ironveil/)
   Copyright (c) 2026 Arena Deobfuscations, MIT License; full text in
   Ironveil/LICENSE. Original IronVeil obfuscator project:
   https://github.com/memcpython/ironveil
+
+wYnFuscate  (wYnFuscate/)
+  wYnFuscate/axom/ is the wYnFuscate deobfuscator by axom0022 (Axomic),
+  vendored from https://github.com/axom0022/wynfuscate-deobf-byaxom
+  (version 1.4.1) with the author's permission to integrate it into this
+  project. Full credit: axom0022 / Axomic. The upstream repository
+  carries no recognized license; that permission is specific to this
+  project and is not a general upstream license. Its README is kept
+  verbatim in wYnFuscate/axom/README.md.
+  wYnFuscate/constant-dumper/ and wYnFuscate/static/ are Arena
+  Deobfuscations' own engines, MIT License. The static engine's
+  container-format facts were cross-checked against the Apache-2.0
+  Melodieshusband/Wynfuscate-deobf tool (attribution: Meloten); the
+  implementation is original.
+
+Centurion  (Centurion/)
+  From the Centurion project by Mova-Ult, integrated into Arena
+  Deobfuscations with the project owner's direction. Credit for
+  Centurion itself belongs to Mova-Ult. No upstream license file was
+  present in the source tree; no additional rights are granted beyond
+  what the owner granted. This engine is INCOMPLETE: static lift/cleaner
+  only, payload recovery currently 0%, partial results only. The
+  original project README is kept verbatim in Centurion/README-original.md;
+  samples, harness artifacts, probe scripts, and the envlog sandbox from
+  the internal tree are not published here. The only local code change
+  in this copy is removal of legacy personal absolute paths.
+
+Rbx Lol  (RbxLol/)
+  Copyright (c) 2026 Arena Deobfuscations, MIT License; full text in
+  RbxLol/LICENSE.
