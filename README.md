@@ -22,7 +22,7 @@ Join the Astral Discord server for support, updates, and new engine releases:
 | MoonSec | v3, v2 | C# (.NET 9) / Python | GPL-3.0 (v3); v2 provenance in NOTICE | [MoonSec/](MoonSec/) |
 | Moonveil | 1.x, 2.x (incl. 2.1.0) | C# / JavaScript / Python | MIT (own + vendored) | [Moonveil/](Moonveil/) |
 | Ironveil | v1 | JavaScript (Node.js) | MIT | [Ironveil/](Ironveil/) |
-| wYnFuscate | axom lift 1.4.1 + own constant dumper/static | Python / JavaScript | axom provenance in NOTICE; own parts MIT | [wYnFuscate/](wYnFuscate/) |
+| wYnFuscate | axom lift 1.4.1 + own constant dumper/static; credit Mrd.dev and Hash.lua | Python / JavaScript | axom provenance in NOTICE; own parts MIT | [wYnFuscate/](wYnFuscate/) |
 | Centurion | v6/v6.1 static lift — **incomplete, partial only** | Python | provenance in NOTICE | [Centurion/](Centurion/) |
 | Rbx Lol | VM decompiler | Python | MIT | [RbxLol/](RbxLol/) |
 | Luraph | v14.7 | Python / Luau harness | larpcorrupt provenance in NOTICE; own static tools MIT | [Luraph/v14.7/](Luraph/v14.7/) |
@@ -54,7 +54,7 @@ node Ironveil/deobfuscator/index.js input.lua output.lua
 Moonveil: see [Moonveil/README.md](Moonveil/README.md) — the C# engine, the
 JS readers, and the vendored analyzers each document their own entry point.
 
-wYnFuscate (axom lift; credit axom0022 / Axomic):
+wYnFuscate (axom lift; credit axom0022 / Axomic, Mrd.dev, and Hash.lua):
 
 ```sh
 python3 wYnFuscate/deobfuscate.py input.lua output.lua

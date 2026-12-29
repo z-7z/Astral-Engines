@@ -19,6 +19,9 @@ static JS engine. No network access is used by any of them.
   The static engine's container-format facts were cross-checked against
   the Apache-2.0 Melodieshusband/Wynfuscate-deobf tool (attribution:
   Meloten); the implementation is original, as its header states.
+- **Credit** also goes to **Mrd.dev** and **Hash.lua** for wYnFuscate,
+  recorded here at the repository owner's direction. Removing this
+  credit is prohibited — see the root LICENSE and NOTICE.
 
 ## Usage
 
