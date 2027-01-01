@@ -29,6 +29,7 @@ Join the Astral Discord server for support, updates, and new engine releases:
 | Luraph | v15.2 (also v15/v15.0/v15.1) — **partial lift, completeness not established** | Node.js / Python / Luau harness | MIT (caomod2077, via ServerDeadd fork) | [Luraph/v15.2/](Luraph/v15.2/) |
 | Eatfuscator | static inspection/recovery | Python | own tools; upstream AGPL-3.0 text kept verbatim | [Eatfuscator/](Eatfuscator/) |
 | ExFuscator | static VM decode / partial lift | Python | MIT | [ExFuscator/](ExFuscator/) |
+| Prometheus | Weak/Strong, WeAreDevs fork, Prometheus-Rust | JavaScript (Node.js) | MIT (own + LeakD upstream, see NOTICE) | [Prometheus/](Prometheus/) |
 
 ## Quick start
 
@@ -101,6 +102,12 @@ ExFuscator (labelled partial lift):
 ```sh
 pip install -r ExFuscator/requirements.txt
 python3 ExFuscator/exfuscator.py input.lua -o output.lua
+```
+
+Prometheus (incl. WeAreDevs fork and Prometheus-Rust; credit LeakD):
+
+```sh
+node Prometheus/bin/pdeobf.js input.lua -o output.lua
 ```
 
 ## Notes

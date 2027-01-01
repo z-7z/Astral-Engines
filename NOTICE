@@ -123,3 +123,17 @@ Luraph v15.2  (Luraph/v15.2/)
   Luau interpreter binaries are not bundled (build provenance not
   independently verified); sample fixtures are not published here.
   Removing or altering this attribution is prohibited; see LICENSE.
+
+Prometheus  (Prometheus/)
+  Static deobfuscator for Prometheus (Weak/Strong), the WeAreDevs fork
+  (same Prometheus family), and Prometheus-Rust, as used by the Astral /
+  Arena Deobfuscations bot. Incorporates and adapts portions of
+  Prometheus Deobfuscator by LeakD
+  (https://github.com/prostone4/Prometheus-Deobfuscator), reviewed at
+  revision dbcc0a2a27b5a6bdd0385d8966b74f55eaf4f313, MIT License,
+  Copyright (c) 2026 LeakD; the upstream notice is kept verbatim in
+  Prometheus/THIRD_PARTY_NOTICES.md. Local compatibility, safety,
+  envelope-normalization, and VM-lifting changes: Copyright (c) 2026
+  the Deobfuscations authors, MIT License; full text in
+  Prometheus/LICENSE. Removing or altering this attribution is
+  prohibited; see LICENSE.
